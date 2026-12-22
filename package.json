@@ -24,7 +24,7 @@
     "@hono/node-server": "2.1.11",
     "devvit": "0.15.8",
     "hono": "4.13.23",
-    "phaser": "4.2.1"
+    "phaser": "4.3.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
